@@ -1,0 +1,23 @@
+const buyBtn = document.getElementById('buy-btn');
+const menuToggle = document.getElementById('menu-toggle');
+const navLinks = document.getElementById('nav-links');
+
+buyBtn.addEventListener('click', () => {
+    buyBtn.textContent = "Added to Cart!";
+    buyBtn.style.backgroundColor = "#22c55e";
+    setTimeout(() => {
+        buyBtn.textContent = "Buy Now";
+        buyBtn.style.backgroundColor = "#a855f7";
+    }, 2000);
+});
+
+menuToggle.addEventListener('click', () => {
+    if (navLinks.style.display === "flex") {
+        navLinks.style.display = "none";
+    } else {
+        navLinks.style.display = "flex";
+        navLinks.style.flexDirection = "column";
+        navLinks.style.width = "100%";
+        navLinks.style.padding = "20px";
+    }
+});
